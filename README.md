@@ -1,2 +1,2 @@
 # github_badge
-what the language uses
+github badge is powerfull
