@@ -1,2 +1,2 @@
 # github_badge
-github badge is 
+github badge
