@@ -1,2 +1,2 @@
 # project_GBadge
-This Project is my achievements
+This Project is my achievements only
